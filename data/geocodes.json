@@ -4100,6 +4100,56 @@
     "confidence": "ok"
   },
   {
+    "webflow_id": "lsc-bloom-marrakech",
+    "slug": "bloom-marrakech",
+    "name": "Bloom Coffee",
+    "city": "Marrakech",
+    "lat": 31.673032799999994,
+    "lng": -8.0348685,
+    "resolvedAddress": "492 Z.A. Al Massar، Marrakech 40100, Morocco",
+    "confidence": "ok"
+  },
+  {
+    "webflow_id": "lsc-fiasom-marrakech",
+    "slug": "fiasom-marrakech",
+    "name": "FIASOM",
+    "city": "Marrakech",
+    "lat": 31.664277499999994,
+    "lng": -8.0397617,
+    "resolvedAddress": "525 Rue Sidi Ghanem، Marrakech 40000, Morocco",
+    "confidence": "ok"
+  },
+  {
+    "webflow_id": "lsc-heibai-marrakech",
+    "slug": "heibai-marrakech",
+    "name": "HeiBai Specialty Coffee",
+    "city": "Marrakech",
+    "lat": 31.646285900000002,
+    "lng": -8.0119367,
+    "resolvedAddress": "Magasin 2, Immeuble luxury, En face mosquée Ibrahim al khalil, route de safi, Marrakesh 40120, Morocco",
+    "confidence": "city-mismatch"
+  },
+  {
+    "webflow_id": "lsc-hesperis-marrakech",
+    "slug": "hesperis-marrakech",
+    "name": "HESPERIS Coffee Factory",
+    "city": "Marrakech",
+    "lat": 31.672009,
+    "lng": -8.0460464,
+    "resolvedAddress": "243, Marrakesh 40110, Morocco",
+    "confidence": "city-mismatch"
+  },
+  {
+    "webflow_id": "lsc-marh-marrakech",
+    "slug": "marh-marrakech",
+    "name": "MARH Coffee Roasters",
+    "city": "Marrakech",
+    "lat": 31.629636899999998,
+    "lng": -8.0080817,
+    "resolvedAddress": "Rue Oued El Makhazine, Marrakech 40000, Morocco",
+    "confidence": "ok"
+  },
+  {
     "webflow_id": "lsc-cafe-velvet-medellin",
     "slug": "cafe-velvet-medellin",
     "name": "Café Velvet",

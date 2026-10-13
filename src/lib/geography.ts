@@ -93,6 +93,7 @@ const META: Record<string, GeoMeta> = {
   "good-coffee-melbourne": { continent: "Oceania", country: "Australia", lat: -37.8136, lng: 144.9631 },
 
   // Africa
+  "specialty-coffee-marrakech": { continent: "Africa", country: "Morocco", lat: 31.6259, lng: -7.9891 },
   "best-coffee-shops-in-cape-town": { continent: "Africa", country: "South Africa", lat: -33.9249, lng: 18.4241 },
 };
 
@@ -139,6 +140,7 @@ export function getCityCenters(): CityCenter[] {
 }
 
 const COUNTRY_FLAGS: Record<string, string> = {
+  "Morocco": "🇲🇦",
   "Turkey": "🇹🇷",
   "India": "🇮🇳",
   "Indonesia": "🇮🇩",
