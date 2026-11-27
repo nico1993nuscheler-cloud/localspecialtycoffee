@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Link";
 
 /**
  * Clean discovery card (design "C"). One per city — used on the homepage

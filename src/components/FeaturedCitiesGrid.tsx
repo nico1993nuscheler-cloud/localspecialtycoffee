@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useMemo, useState } from "react";
 import type { City } from "@/lib/types";
 import { ALL_CONTINENTS, getCityGeo, type Continent } from "@/lib/geography";

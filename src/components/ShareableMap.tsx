@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { MapPoint } from "@/lib/geo-points";
 import { googleMapsRouteUrl, MAPS_ROUTE_CAP } from "@/lib/maps-export";
 import { CityMapLazy } from "@/components/CityMapLazy";

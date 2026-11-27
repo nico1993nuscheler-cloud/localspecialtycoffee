@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 
 /**
  * Contextual UGC prompt. The /submissions flow already exists but had zero

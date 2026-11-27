@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllCategories, getCityBySlug, getPlacesInCity } from "@/lib/data";

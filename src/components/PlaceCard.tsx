@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { BRAND } from "@/lib/brand";
 import { getCityFlag } from "@/lib/geography";
 import type { PlaceWithRefs } from "@/lib/types";
